@@ -1,0 +1,10 @@
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^users/create$ users/create.php [L]
+RewriteRule ^users/read$ users/read.php [L]
+RewriteRule ^users/read-one$ users/read_one.php [L]
+RewriteRule ^users/update$ users/update.php [L]
+RewriteRule ^users/delete$ users/delete.php [L]
